@@ -7,7 +7,7 @@ Passionate Computer Science student skilled in mobile and full-stack development
 
 **B.Sc. in Computer Science and Engineering**  
 Daffodil International University, Dhaka, Bangladesh (2022 – Present)  
-CGPA: 3.60 / 4.00 (Final Semester)
+CGPA: 3.63 / 4.00 
 
 ---
 
@@ -16,7 +16,7 @@ CGPA: 3.60 / 4.00 (Final Semester)
 - **Programming Languages:** Kotlin, Java, Python, C, C++  
 - **Mobile Development:** Android Jetpack, MVVM, Flutter, Firebase, REST API Integration  
 - **Backend Development:** Django, DRF, MERN stack  
-- **Database:** Firebase, SQLite, Room, MySQL  
+- **Database:** Firebase, SQLite, Room, MySQL 
 - **IoT & Edge AI:** Arduino, ESP32-CAM, Sensors, ML inference  
 - **AI & Machine Learning:** Deep Learning, AI Agents, Gemini API  
 - **Others:** UI/UX Design, Problem Solving, Team Collaboration
