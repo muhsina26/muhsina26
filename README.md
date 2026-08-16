@@ -80,6 +80,7 @@ IoT system for real-time cockroach detection and automatic repelling using ML in
 ## 📬 Contact & Links
 
 - **Email:** [muhsina.tasnim15@gmail.com](mailto:muhsina.tasnim15@gmail.com)
+- **Email:** [tasnim15-5763@diu.edu.bd](mailto:tasnim15-5763@diu.edu.bd)
 - **LinkedIn:** [linkedin.com/in/muhsina-tasnim](https://www.linkedin.com/in/muhsina-tasnim-156b42390)
 
 ### 🎨 Creative Corner & Ventures
