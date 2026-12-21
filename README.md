@@ -116,9 +116,11 @@ CGPA: 3.63 / 4.00
 ### Online Presence
 
 - MTRN Technologies (Facebook): [Company and app updates](https://www.facebook.com/profile.php?id=61595979546801)
+- Facebook: [Personal Profile](https://www.facebook.com/maneal.raiza/)
 - Instagram: [@muhsina3677](https://www.instagram.com/muhsina3677)
 - YouTube: [@Muhsina15](https://www.youtube.com/@Muhsina15) | [@MeowMeow_Arts](https://www.youtube.com/@MeowMeow_Arts)
 
 ### Non-Tech Business
 
-- Shuktara (Facebook Page): [Shuktara](https://www.facebook.com/profile.php?id=61585407278830), my separate non-tech business venture
+- Shuktara (Facebook Page): [Shuktara](https://www.facebook.com/profile.php?id=61585407278830)
+- Cozyspell Studio (Facebook Page) :[Cozyspeell Studio](https://www.facebook.com/profile.php?id=100038469347527)
