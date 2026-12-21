@@ -123,4 +123,4 @@ CGPA: 3.63 / 4.00
 ### Non-Tech Business
 
 - Shuktara (Facebook Page): [Shuktara](https://www.facebook.com/profile.php?id=61585407278830)
-- Cozyspell Studio (Facebook Page) :[Cozyspeell Studio](https://www.facebook.com/profile.php?id=100038469347527)
+- Cozyspell Studio (Facebook Page) :[Cozyspell Studio](https://www.facebook.com/profile.php?id=100038469347527)
